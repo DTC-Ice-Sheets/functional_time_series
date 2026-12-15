@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "DTC-IS Functional Time Series"
+abstract: >-
+  The functional_time_series module is a sub-component of the Digital Twin
+  Component for Ice Sheets (DTC-IS), an ESA-funded, EO-driven digital twin
+  project. It reduces a panel of space-time ice-sheet data to a few
+  coefficients per cycle, compressing seasonal variation into a form usable
+  as a predictor.
+authors:
+  - given-names: Amber
+    family-names: Leeson
+    affiliation: Lancaster University
+    email: a.leeson@lancaster.ac.uk
+  - name: "DTC-IS consortium"
+    email: support@dtc-ice-sheets.org
+    website: "https://dtc-ice-sheets.org/"
+license: MIT
+repository-code: "https://github.com/DTC-Ice-Sheets/functional_time_series"
+url: "https://dtc-ice-sheets.github.io/functional_time_series/"
+keywords:
+  - ice sheets
+  - digital twin
+  - functional data analysis
+  - time series
+  - Greenland
+  - earth observation
